@@ -1,0 +1,373 @@
+  /* Use Google Font */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    :root {
+      --bg-color: #121212;
+      --text-color: #C0C0C0;
+    }
+
+   :root {
+  --accent-color: #007bff;
+  --back-bg: linear-gradient(135deg, var(--accent-color), silver);
+  --back-text: #121212;
+}
+
+[data-theme="dark"] {
+  --accent-color: #00c6ff;
+  --back-bg: linear-gradient(135deg, var(--accent-color), #333);
+  --back-text: #fff;
+}
+    .light-mode {
+      --bg-color: #FFFFFF;
+      --text-color: #121212;
+    }
+
+    /* Hero section style */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 600;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+    }
+    .hero p:hover,.hero h1:hover{
+        color: var(--accent-color, #00ADB5);
+    }
+
+    /* Toggle button */
+    #modeToggle {
+      cursor: pointer;
+      font-size: 1.5rem;
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: none;
+      border: none;
+      color: var(--text-color);
+    }
+
+    #modeToggle:focus {
+      outline: none;
+    }
+    /* for nav */
+    .navbar {
+  background-color: var(--bg-color);
+}
+
+.navbar .nav-link, 
+.navbar .navbar-brand {
+  color: var(--text-color);
+  transition: color 0.3s;
+}
+
+.navbar .nav-link:hover, 
+.navbar .navbar-brand:hover {
+  color: var(--accent-color, #00ADB5);
+}
+
+.navbar-toggler {
+  border-color: var(--text-color);
+}
+
+.navbar-toggler-icon {
+  background-image: none;
+  position: relative;
+}
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after,
+.navbar-toggler-icon div,
+.navbar-toggler-icon:hover {
+  background-color: var(--text-color);
+  content: '';
+  display: block;
+  height: 2px;
+  margin: 5px 0;
+  width: 20px;
+  
+}
+.hero .button:hover{
+    color: var(--accent-color, #00ADB5);
+}
+/* HERO IMAGE CSS */
+.hero-img-flip {
+  width: 150px;
+  height: 150px;
+  perspective: 1000px; /* 3D depth */
+  margin: 0 auto;
+  border-radius: 50%;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  transition: box-shadow 0.3s;
+}
+
+.hero-img-flip:hover {
+  box-shadow: 0 0 25px var(--accent-color);
+}
+
+.flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.8s;
+}
+
+.hero-img-flip:hover .flip-inner {
+  transform: rotateX(180deg);
+}
+
+.flip-front, .flip-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  backface-visibility: hidden;
+  border: 3px solid var(--accent-color);
+}
+
+.flip-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%; /* adjust your face position */
+}
+
+.flip-back {
+  background: var(--back-bg);
+  color: var(--back-text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: rotateX(180deg);
+  font-weight: bold;
+  font-size: 1rem;
+}
+/* about */
+#about h2:hover,#about p:hover{
+    color: var(--accent-color, #00ADB5);
+}
+/* effect for cards hover */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px var(--accent-color);
+}
+/* for floating items */
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: -1; /* keep behind content */
+}
+
+#particles-js canvas {
+  pointer-events: auto;
+}
+
+.hero {
+  position: relative;
+  z-index: 1; /* above particles */
+}
+/* download */
+.download-card {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  border: 1px solid var(--accent-color);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.download-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 0 20px var(--accent-color);
+}
+
+.download-btn {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.download-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px var(--accent-color);
+}
+
+/* project */
+/* Project Cards Section Styling */
+#projects .card {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+
+  
+}
+#projects .card img {
+  width: 100%;                /* Make sure it fills card width */
+  height: 200px;              /* Fixed height for uniformity */
+  object-fit: cover;          /* Crop and fill nicely */
+  object-position: center;    /* Keep the center part visible */
+  border-top-left-radius: 1rem;   /* Match card corner radius */
+  border-top-right-radius: 1rem;
+  display: block;             /* Removes small gaps below img */
+   object-position: center 25%; /* adjust your face position */
+}
+
+
+#projects .card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 20px var(--accent-color);
+}
+
+#projects .card img {
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+  object-fit: cover;
+  height: 200px;
+}
+
+#projects .card-title {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+#projects .btn {
+  font-size: 0.9rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+#projects .btn-primary:hover {
+  background-color: var(--accent-color);
+  color: var(--back-text);
+}
+
+#projects .btn-dark:hover {
+  background-color: var(--accent-color);
+  color: var(--back-text);
+}
+#projects .card .card-title {
+  transition: color 0.3s;
+}
+
+#projects .card:hover .card-title {
+  color: var(--accent-color, #00ADB5);
+}
+#projects .card img {
+  transition: transform 0.5s ease;
+}
+
+#projects .card:hover img {
+  transform: scale(1.05);
+}
+
+#projects .card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#projects .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px var(--accent-color, #00ADB5);
+}
+/* skill */
+/* Skill card hover animation (keep this if you already have) */
+.skill-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px var(--accent-color, #00ADB5);
+}
+
+/* Skill logo base animation */
+.skill-card i {
+  transition: transform 0.5s ease;
+}
+
+/* On hover, skill logo rotates slightly */
+.skill-card:hover i {
+  transform: rotate(-10deg) scale(1.2);
+}
+
+/* contact us */
+form input, form textarea {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+form input:focus, form textarea:focus {
+  transform: scale(1.02);
+  box-shadow: 0 0 10px var(--accent-color, #00ADB5);
+  outline: none;
+}
+/* icon social media */
+
+.social-icon {
+  color: var(--text-color);
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icon:hover {
+  transform: translateY(-5px) scale(1.2);
+  color: var(--accent-color);
+}
+
+/* fotter  */
+.social-icon {
+  font-size: 2rem;
+  transition: transform 0.4s, color 0.4s;
+  color: var(--text-color);
+}
+
+.social-icon.github:hover {
+  color: #333;
+  transform: translateY(-5px) scale(1.2);
+}
+
+.social-icon.linkedin:hover {
+  color: #0A66C2;
+  transform: translateY(-5px) scale(1.2);
+}
+
+.social-icon.email:hover {
+  color: #c71610;
+  transform: translateY(-5px) scale(1.2);
+}
+
+.social-icon.instagram:hover {
+  color: #E4405F;
+  transform: translateY(-5px) scale(1.2);
+}
+
+/* Fade in animation when scrolling */
+.social-icons {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.social-icons.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

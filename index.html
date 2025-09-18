@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bharani Dharan | Portfolio</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons (optional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+ <!-- this is for typing effect -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <!-- scrool effect -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<!-- for floating items -->
+ <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+<!-- <style>
+    
+    Use Google Font
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    :root {
+      --bg-color: #121212;
+      --text-color: #C0C0C0;
+    }
+
+   :root {
+  --accent-color: #007bff;
+  --back-bg: linear-gradient(135deg, var(--accent-color), silver);
+  --back-text: #121212;
+}
+
+[data-theme="dark"] {
+  --accent-color: #00c6ff;
+  --back-bg: linear-gradient(135deg, var(--accent-color), #333);
+  --back-text: #fff;
+}
+    .light-mode {
+      --bg-color: #FFFFFF;
+      --text-color: #121212;
+    }
+
+    /* Hero section style */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 600;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+    }
+    .hero p:hover,.hero h1:hover{
+        color: var(--accent-color, #00ADB5);
+    }
+
+    /* Toggle button */
+    #modeToggle {
+      cursor: pointer;
+      font-size: 1.5rem;
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: none;
+      border: none;
+      color: var(--text-color);
+    }
+
+    #modeToggle:focus {
+      outline: none;
+    }
+    /* for nav */
+    .navbar {
+  background-color: var(--bg-color);
+}
+
+.navbar .nav-link, 
+.navbar .navbar-brand {
+  color: var(--text-color);
+  transition: color 0.3s;
+}
+
+.navbar .nav-link:hover, 
+.navbar .navbar-brand:hover {
+  color: var(--accent-color, #00ADB5);
+}
+
+.navbar-toggler {
+  border-color: var(--text-color);
+}
+
+.navbar-toggler-icon {
+  background-image: none;
+  position: relative;
+}
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after,
+.navbar-toggler-icon div,
+.navbar-toggler-icon:hover {
+  background-color: var(--text-color);
+  content: '';
+  display: block;
+  height: 2px;
+  margin: 5px 0;
+  width: 20px;
+  
+}
+.hero .button:hover{
+    color: var(--accent-color, #00ADB5);
+}
+/* HERO IMAGE CSS */
+.hero-img-flip {
+  width: 150px;
+  height: 150px;
+  perspective: 1000px; /* 3D depth */
+  margin: 0 auto;
+  border-radius: 50%;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  transition: box-shadow 0.3s;
+}
+
+.hero-img-flip:hover {
+  box-shadow: 0 0 25px var(--accent-color);
+}
+
+.flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.8s;
+}
+
+.hero-img-flip:hover .flip-inner {
+  transform: rotateX(180deg);
+}
+
+.flip-front, .flip-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  backface-visibility: hidden;
+  border: 3px solid var(--accent-color);
+}
+
+.flip-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%; /* adjust your face position */
+}
+
+.flip-back {
+  background: var(--back-bg);
+  color: var(--back-text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: rotateX(180deg);
+  font-weight: bold;
+  font-size: 1rem;
+}
+/* about */
+#about h2:hover,#about p:hover{
+    color: var(--accent-color, #00ADB5);
+}
+/* effect for cards hover */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px var(--accent-color);
+}
+/* for floating items */
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: -1; /* keep behind content */
+}
+
+#particles-js canvas {
+  pointer-events: auto;
+}
+
+.hero {
+  position: relative;
+  z-index: 1; /* above particles */
+}
+/* download */
+.download-card {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  border: 1px solid var(--accent-color);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.download-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 0 20px var(--accent-color);
+}
+
+.download-btn {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.download-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px var(--accent-color);
+}
+
+/* project */
+/* Project Cards Section Styling */
+#projects .card {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+
+  
+}
+#projects .card img {
+  width: 100%;                /* Make sure it fills card width */
+  height: 200px;              /* Fixed height for uniformity */
+  object-fit: cover;          /* Crop and fill nicely */
+  object-position: center;    /* Keep the center part visible */
+  border-top-left-radius: 1rem;   /* Match card corner radius */
+  border-top-right-radius: 1rem;
+  display: block;             /* Removes small gaps below img */
+   object-position: center 25%; /* adjust your face position */
+}
+
+
+#projects .card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 20px var(--accent-color);
+}
+
+#projects .card img {
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+  object-fit: cover;
+  height: 200px;
+}
+
+#projects .card-title {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+#projects .btn {
+  font-size: 0.9rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+#projects .btn-primary:hover {
+  background-color: var(--accent-color);
+  color: var(--back-text);
+}
+
+#projects .btn-dark:hover {
+  background-color: var(--accent-color);
+  color: var(--back-text);
+}
+#projects .card .card-title {
+  transition: color 0.3s;
+}
+
+#projects .card:hover .card-title {
+  color: var(--accent-color, #00ADB5);
+}
+#projects .card img {
+  transition: transform 0.5s ease;
+}
+
+#projects .card:hover img {
+  transform: scale(1.05);
+}
+
+#projects .card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#projects .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px var(--accent-color, #00ADB5);
+}
+/* skill */
+/* Skill card hover animation (keep this if you already have) */
+.skill-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px var(--accent-color, #00ADB5);
+}
+
+/* Skill logo base animation */
+.skill-card i {
+  transition: transform 0.5s ease;
+}
+
+/* On hover, skill logo rotates slightly */
+.skill-card:hover i {
+  transform: rotate(-10deg) scale(1.2);
+}
+
+/* contact us */
+form input, form textarea {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+form input:focus, form textarea:focus {
+  transform: scale(1.02);
+  box-shadow: 0 0 10px var(--accent-color, #00ADB5);
+  outline: none;
+}
+/* icon social media */
+
+.social-icon {
+  color: var(--text-color);
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icon:hover {
+  transform: translateY(-5px) scale(1.2);
+  color: var(--accent-color);
+}
+
+/* fotter  */
+.social-icon {
+  font-size: 2rem;
+  transition: transform 0.4s, color 0.4s;
+  color: var(--text-color);
+}
+
+.social-icon.github:hover {
+  color: #333;
+  transform: translateY(-5px) scale(1.2);
+}
+
+.social-icon.linkedin:hover {
+  color: #0A66C2;
+  transform: translateY(-5px) scale(1.2);
+}
+
+.social-icon.email:hover {
+  color: #c71610;
+  transform: translateY(-5px) scale(1.2);
+}
+
+.social-icon.instagram:hover {
+  color: #E4405F;
+  transform: translateY(-5px) scale(1.2);
+}
+
+/* Fade in animation when scrolling */
+.social-icons {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.social-icons.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+ 
+
+</style> -->
+
+ 
+</head>
+<body>
+  <!-- floating effect particles.js -->
+  <div id="particles-js"></div>
+
+    <!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Bharani Dharan</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#skills">Skills</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#projects">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+       <button id="modeToggle" aria-label="Toggle Theme">
+  <i class="fas fa-moon"></i> <!-- This will switch dynamically -->
+</button>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Dark/Light mode toggle -->
+  <!-- <button id="modeToggle" aria-label="Toggle dark/light mode">
+    <i class="fas fa-moon"></i>
+  </button> -->
+  
+ 
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-img-flip mb-3">
+  <div class="flip-inner">
+    <div class="flip-front">
+       <img src="images/pet.jpg" alt="Bharani Dharan">   <!--replace with your image path  -->
+    </div>
+    <div class="flip-back">
+      <i class="fas fa-user-circle fa-2x mb-2"></i>
+      <span>Bharani Dharan</span>
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+    <h1>I’m Bharani Dharan, <span class="typing"></span></h1>
+    <p>I'm a passionate Frontend Developer who loves building clean and modern websites.</p>
+    <a href="#projects" class="button btn btn-outline-light mt-3">View Projects</a>
+    <!-- <a href="cv/BharaniDharanCV.pdf" download class="btn btn-accent mt-3 pulse">Download CV</a> -->
+
+  </section>
+  <!-- download setction -->
+<section data-aos="fade-up" id="download" class="py-5" style="background: var(--back-bg); color: var(--back-text);">
+  <div class="container text-center">
+    <h2 class="mb-4">Download & Demo</h2>
+    <p class="mb-4">Get my resume or check out my live template demo!</p>
+    
+    <div class="row justify-content-center">
+      <div class="col-md-4 mb-3">
+        <div class="card text-center download-card">
+          <div class="card-body">
+            <h5 class="card-title">Resume</h5>
+            <p class="card-text">Download my CV in PDF format.</p>
+            <a href="assets/Bharani-Resume.pdf" download class="btn btn-primary download-btn">
+              <i class="fas fa-file-download"></i> Download
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4 mb-3">
+        <div class="card text-center download-card">
+          <div class="card-body">
+            <h5 class="card-title">Login Template</h5>
+            <p class="card-text">View the live demo of my login page template.</p>
+            <a href="https://bharanilogin.netlify.app/" target="_blank" class="btn btn-success download-btn">
+              <i class="fas fa-external-link-alt spin-icon"></i> Live Demo
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- About Section -->
+<section id="about" data-aos="fade-up" class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-4">About Me</h2>
+    
+
+    <p class="mx-auto" style="max-width: 600px;">
+      Hello! I'm Bharani Dharan, a frontend developer who loves crafting clean and modern websites. 
+      I enjoy transforming ideas into real products that look great and work seamlessly across all devices.
+    </p>
+  </div>
+</section>
+<!-- project section -->
+ <section id="projects" class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-4" data-aos="zoom-in " style="color: var(--accent-color);">Projects</h2>
+    <p class="mb-5">Here are some of the projects I've built recently. Click to see live demos or view the code!</p>
+
+    <div class="row">
+
+      <!-- Project 1: Todo List App (React) -->
+      <div class="col-md-4 mb-4" data-aos="flip-left">
+        <div class="card h-100">
+          <img src="images/pet.jpg" class="card-img-top" alt="Todo List App">
+          <div class="card-body">
+            <h5 class="card-title">Todo List App</h5>
+            <p class="card-text">A simple and clean React-based Todo List to manage your daily tasks efficiently.</p>
+          </div>
+          <div class="card-footer d-flex justify-content-around">
+            <a href="#" target="_blank" class="btn btn-primary btn-sm">
+              <i class="fas fa-play"></i> Live Demo
+            </a>
+            <a href="#" target="_blank" class="btn btn-dark btn-sm">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: Online Pet Shop (Django Fullstack) -->
+      <div class="col-md-4 mb-4" data-aos="flip-left">
+        <div class="card h-100">
+          <img src="images/pet.jpg" class="card-img-top" alt="Online Pet Shop">
+          <div class="card-body">
+            <h5 class="card-title">Online Pet Shop</h5>
+            <p class="card-text">A full-stack eCommerce site built with Django where users can browse and buy pets & supplies.</p>
+          </div>
+          <div class="card-footer d-flex justify-content-around">
+            <a href="#" target="_blank" class="btn btn-primary btn-sm">
+              <i class="fas fa-play"></i> Live Demo
+            </a>
+            <a href="#" target="_blank" class="btn btn-dark btn-sm">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+     
+
+      <!-- Project 3: Mini Projects Pack -->
+     <!-- Mini Projects Section -->
+<section id="mini-projects" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Mini Projects</h2>
+
+    <div class="row justify-content-center mb-3">
+      <div class="col-md-8">
+        <div class="card shadow-sm project-card" data-aos="fade-up">
+          <img src="images/claculator.jpg" class="card-img-top" alt="Calculator Project">
+          <div class="card-body">
+            <h5 class="card-title">Calculator</h5>
+            <p class="card-text">A sleek calculator built with HTML, CSS, and JavaScript featuring animated buttons and clean design.</p>
+            <a href="#" class="btn btn-outline-primary">View Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row justify-content-center mb-3">
+      <div class="col-md-8">
+        <div class="card shadow-sm project-card" data-aos="fade-up">
+          <img src="images/login.jpg" class="card-img-top" alt="Login Page">
+          <div class="card-body">
+            <h5 class="card-title">Login Page Template</h5>
+            <p class="card-text">A modern login page template with smooth transitions, responsive layout, and professional style.</p>
+            <a href="https://bharanilogin.netlify.app/" class="btn btn-outline-primary">View Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row justify-content-center mb-3">
+      <div class="col-md-8">
+        <div class="card shadow-sm project-card" data-aos="fade-up">
+          <img src="images/time.jpg" class="card-img-top" alt="Timer App">
+          <div class="card-body">
+            <h5 class="card-title">Timer App</h5>
+            <p class="card-text">A simple timer web app with start/stop/reset, styled with modern buttons and clean display.</p>
+            <a href="#" class="btn btn-outline-primary">View Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row justify-content-center mb-3">
+      <div class="col-md-8">
+        <div class="card shadow-sm project-card" data-aos="fade-up">
+          <img src="images/weather.jpg" class="card-img-top" alt="Weather Widget">
+          <div class="card-body">
+            <h5 class="card-title">Weather Widget</h5>
+            <p class="card-text">A clean weather widget showing current temperature and condition, styled to fit any website.</p>
+            <a href="#" class="btn btn-outline-primary">View Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+ <!-- skill -->
+       <!-- Skills Section -->
+<section id="skills" class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-4">Skills</h2>
+    <div class="row justify-content-center">
+      
+      <div class="col-6 col-md-3 mb-4" data-aos="fade-up">
+        <div class="card skill-card">
+          <div class="card-body">
+            <i class="fab fa-html5 fa-3x text-danger mb-2"></i>
+            <h6 class="card-title">HTML5</h6>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-6 col-md-3 mb-4" data-aos="fade-up">
+        <div class="card skill-card">
+          <div class="card-body">
+            <i class="fab fa-css3-alt fa-3x text-primary mb-2"></i>
+            <h6 class="card-title">CSS3</h6>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-6 col-md-3 mb-4" data-aos="fade-up">
+        <div class="card skill-card">
+          <div class="card-body">
+            <i class="fab fa-js-square fa-3x text-warning mb-2"></i>
+            <h6 class="card-title">JavaScript</h6>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-6 col-md-3 mb-4" data-aos="fade-up">
+        <div class="card skill-card">
+          <div class="card-body">
+            <i class="fab fa-react fa-3x text-info mb-2"></i>
+            <h6 class="card-title">React</h6>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 mb-4" data-aos="fade-up">
+        <div class="card skill-card">
+          <div class="card-body">
+            <i class="fab fa-python fa-3x text-success mb-2"></i>
+            <h6 class="card-title">Python</h6>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 mb-4" data-aos="fade-up">
+        <div class="card skill-card">
+          <div class="card-body">
+            <i class="fab fa-bootstrap fa-3x text-purple mb-2"></i>
+            <h6 class="card-title">Bootstrap</h6>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 mb-4" data-aos="fade-up">
+        <div class="card skill-card">
+          <div class="card-body">
+            <i class="fas fa-database fa-3x text-secondary mb-2"></i>
+            <h6 class="card-title">Database</h6>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- contact us -->
+ <section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Me</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <form>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name" required>
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Your Email" required>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <div class="text-center">
+            <button type="submit" class="btn btn-primary px-4">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="py-4" style="background-color: var(--bg-color); color: var(--text-color);">
+  <div class="container text-center">
+    <p class="mb-3">Connect with me</p>
+    <div class="social-icons d-flex justify-content-center mb-3">
+      <a href="https://github.com/bharani4112" target="_blank" class="social-icon github mx-2" title="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://linkedin.com/in/yourusername" target="_blank" class="social-icon linkedin mx-2" title="LinkedIn">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="mailto:bharanideveloperjob@gmail.com" target="_blank" class="social-icon email mx-2" title="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="https://instagram.com/bharanii" target="_blank" class="social-icon instagram mx-2" title="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+    <small>&copy; 2025 Bharani Dharan. All rights reserved.</small>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="index.js"></script>
+ <script>
+//  var typed = new Typed(".typing", {
+//   strings: ["Web Developer", "Frontend ", "backend","database"],
+//   typeSpeed: 100,
+//   backSpeed: 60,
+//   loop: true
+// });
+// particlesJS("particles-js", {
+//   "particles": {
+//     "number": {"value": 80, "density": {"enable": true, "value_area": 800}},
+//     "color": {"value": "#00c6ff"},
+//     "shape": {"type": "circle"},
+//     "opacity": {"value": 0.5},
+//     "size": {"value": 3, "random": true},
+//     "line_linked": {"enable": true, "distance": 150, "color": "#00c6ff", "opacity": 0.4, "width": 1},
+//     "move": {"enable": true, "speed": 2}
+//   },
+//   "interactivity": {
+//     "detect_on": "canvas",
+//     "events": {
+//       "onhover": {"enable": true, "mode": "grab"},
+//       "onclick": {"enable": true, "mode": "push"},
+//       "resize": true
+//     },
+//     "modes": {
+//       "grab": {"distance": 200, "line_linked": {"opacity": 1}},
+//       "push": {"particles_nb": 4}
+//     }
+//   },
+//   "retina_detect": true
+// });
+// document.addEventListener('DOMContentLoaded', () => {
+//   const observer = new IntersectionObserver(entries => {
+//     entries.forEach(entry => {
+//       if(entry.isIntersecting) {
+//         entry.target.classList.add('visible');
+//       }
+//     });
+//   }, { threshold: 0.1 });
+
+//   observer.observe(document.querySelector('.social-icons'));
+// });
+//   AOS.init();
+</script>
+</body>
+</html>
